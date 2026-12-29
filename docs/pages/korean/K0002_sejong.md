@@ -56,7 +56,7 @@ isPublished: true
 4. 在報名期間報名  (世宗學堂的課程提供不同的授課語言，每年有 4 個梯次可以報名) 
    ![register web](/files/images/korean/K0002_6.png)
   
-5. 成功報名後，點選右上角的 My Class 報名成功的課程會顯示在 **`waiting`**，即可等待開課
+5. 成功報名後，點選右上角的 My Class 報名成功的課程會顯示在 **`Enrolled`**，即可等待開課
    ![waiting class](/files/images/korean/K0002_7.png)
 
 ## 注意事項
