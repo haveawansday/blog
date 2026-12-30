@@ -36,4 +36,4 @@ Hi,
 3. 如果覺得很難用，那就不用理它了。
 4. 以上的心理準備都有了，視同同意上述內容，歡迎大家使用看看～
 
-<iframe src="/words_exam.html" frameborder="0" width="100%" height="800" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
+<iframe src="/blog/words_exam.html" frameborder="0" width="100%" height="800" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
